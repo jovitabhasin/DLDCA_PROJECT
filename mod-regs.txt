@@ -1,0 +1,4 @@
+rax (old = 1, new = 6)
+rcx (old = 0, new = 4198427)
+r11 (old = 0, new = 770)
+rip (old = 0x401019 <_start+25>, new = 0x40101b <_start+27>)

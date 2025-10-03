@@ -1,0 +1,8 @@
+shiftReg1 - shiftReg was declared as a wire. It should be declared as a reg as it is a storage element.
+
+ShiftReg2 - Incorrect shifting logic. It was shifting the register value to right and inserting input to MSB.
+
+ShiftReg3 - assign statement was used for ShiftReg but it changes value only after clock cycles so always block should be used.
+
+ShiftReg4 - else statement was missing which lead to incorrect assignment of ShiftReg after reset.
+
